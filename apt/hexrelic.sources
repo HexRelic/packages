@@ -1,0 +1,5 @@
+Types: deb
+URIs: https://hexrelic.github.io/packages/apt
+Suites: stable
+Components: main
+Signed-By: /usr/share/keyrings/hexrelic-archive-keyring.gpg

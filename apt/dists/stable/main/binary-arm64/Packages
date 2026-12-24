@@ -1,0 +1,22 @@
+Package: firecracker-manager
+Architecture: all
+Version: 0.8.0-1
+Priority: optional
+Section: admin
+Maintainer: Firecracker Manager contributors
+Depends: python3 (>= 3.11), fakeroot, squashfs-tools, e2fsprogs, slirp4netns, iproute2, iptables, openssh-client, ca-certificates, util-linux, procps
+Recommends: zstd
+Suggests: tigervnc-viewer
+Filename: pool/main/f/firecracker-manager/firecracker-manager_0.8.0-1_all.deb
+Size: 189648
+SHA256: fca659f6b9491fc0ba1078717e0dc76d1201dfa7133c94597380a630ad834ad6
+SHA512: 3d8b83e4db261db4c17364800028f01b4cb81b85789785ef95dac37fa748ebb9002f6c2e9287f5d788add679b55d7d7accd637a6e2c6175ed8bc74224d1f8edb
+Homepage: https://github.com/HexRelic/fcmgr
+Description: Local Firecracker microVM manager (experimental)
+ TUI and CLI that run Firecracker microVMs as your own user, without root and
+ without a daemon. Guests are Debian, Ubuntu or Arch Linux, with user-space NAT,
+ snapshots, port forwards and an optional XFCE desktop over SSH.
+ .
+ Firecracker, a guest kernel and the guest systems are downloaded when first
+ needed. No binaries are included in this package.
+
