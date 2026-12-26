@@ -18,6 +18,7 @@ Add it once, and the apps update together with the rest of your system.
 | Package | What it is | Source |
 |---|---|---|
 | `firecracker-manager` | fcmgr, which creates and runs Firecracker microVMs from your terminal | [HexRelic/fcmgr](https://github.com/HexRelic/fcmgr) |
+| `linuxricer` | LinuxRicer, which themes your whole Linux desktop from one palette | [HexRelic/LinuxRicer](https://github.com/HexRelic/LinuxRicer) |
 
 These are the same files as on the releases page of each app. Each of them can be rebuilt from its source, and the app's documentation says how.
 
