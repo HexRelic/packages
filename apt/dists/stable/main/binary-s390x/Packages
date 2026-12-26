@@ -22,18 +22,18 @@ Description: Local Firecracker microVM manager (experimental)
 
 Package: linuxricer
 Architecture: all
-Version: 1.11.1
+Version: 1.11.2
 Priority: optional
 Section: x11
 Maintainer: HexRelic
-Installed-Size: 18546
+Installed-Size: 18548
 Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-4.0 (>= 4.14), gir1.2-adw-1 (>= 1.5), libglib2.0-bin, librsvg2-common
 Recommends: ca-certificates, dconf-cli, fontconfig, fonts-urw-base35, gjs, gir1.2-gtk-3.0, gir1.2-gtklayershell-0.1, gir1.2-wnck-3.0, gtk-update-icon-cache
 Suggests: flatpak, xfconf, git, entr
-Filename: pool/main/l/linuxricer/linuxricer_1.11.1_all.deb
-Size: 7556792
-SHA256: 78316d53f675d7b8e5fea534c064fc8a404602008af2051c4d163f2b6e69dddc
-SHA512: 061331d1ad7d57f238bfc2a0fbcb27a7d1f517549fb59fa33406af6c72dbd013c9d0e48efe89d2fdd8313bb2b6a532ead1c38dc8de696603410780e6ea705ebc
+Filename: pool/main/l/linuxricer/linuxricer_1.11.2_all.deb
+Size: 7558244
+SHA256: 2213b6ed3fc898fcb220d9e04b56a4fc606fe18914477d585d1c01bd113fdca3
+SHA512: e01483c89f352e3bb654f773a53cfe6d892b7076ef2175d3cd4a2119d9548e84bd80a7b661874d6aa4d370445dd442d1f89cb5f55aba5e306e0ad7e7c0ecf940
 Homepage: https://github.com/HexRelic/LinuxRicer
 Description: Theme (rice) your whole Linux desktop from one app
  LinuxRicer turns one palette, one set of fonts and one wallpaper into consistent configuration for your desktop, terminals, shells, editors, bars, launchers and browsers. Local-first: no telemetry, and it only goes online for what you pick: the free fonts of a rice, at pinned versions, or the optional tmux plugin manager. Every change is previewed, backed up and can be undone, and your original setup is snapshotted before anything changes.
